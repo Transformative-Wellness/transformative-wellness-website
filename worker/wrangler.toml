@@ -12,7 +12,7 @@ compatibility_date = "2026-08-04"
 
 [vars]
 ALLOWED_ORIGIN = "https://transformativemedspa.com"
-GHL_HOOK_URL = "https://services.leadconnectorhq.com/hooks/IN6N5nD3xf59nxEy2E7F/webhook-trigger/c435cf9e-2fa6-41eb-a160-6f2ea9823237"
+GHL_HOOK_URL = "https://services.leadconnectorhq.com/hooks/IN6N5nD3xf59nxEy2E7F/webhook-trigger/6202b464-e306-4acb-abac-2838deb6b841"
 
 # Serve from your own domain instead of *.workers.dev.
 [[routes]]
